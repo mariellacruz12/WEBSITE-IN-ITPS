@@ -1,0 +1,195 @@
+*{
+    cursor: url("flincursor.png"), auto;
+}
+.box {
+    background-color: #00000080;
+    padding: 1px;
+}
+header{
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: #D7ECF6ff
+}
+#box1{
+    justify-content: center;
+    align-items: center;
+    width: 850px;
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 5px;
+    border: 6px double #D7ECF6ff;
+    border-radius: 20px;
+    background-color: #00000080;
+}
+#box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+    padding: 2px;
+    border: 6px double #D7ECF6ff;
+    border-radius: 20px;
+    background-color: #00000080;
+}
+
+#box3{
+    display: auto;
+    justify-content: center;
+    align-items: center;
+    width: 900px;
+    margin-top: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+    padding: 2px;
+    border: 2px solid #D7ECF6ff;
+    border-radius: 10px;
+    background-image: url(meow2.jpeg);
+}
+#box4{
+    justify-content: center;
+    align-items: center;
+    border: 6px double #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #00000080;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 60px;
+    width: 300px;
+}
+*{box-sizing: border-box;}
+h1{
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #D7ECF6ff
+}
+h4{
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    color: #D7ECF6ff
+}
+.navbar ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    height: 50px;
+
+    width: 60%;
+    height: 50px;
+    padding: 0px;
+    margin: auto;
+    overflow: hidden;
+    border: 2px solid #D7ECF6ff;
+    border-radius: 8px;
+    background-color: #00000080;
+    border-radius: 20px;
+}
+.navbar a{
+    color: #D7ECF6ff;
+    display:flex;
+    text-align: center;
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 15px;
+    text-decoration: none;
+}
+.navbar a:hover{
+    background-color: rgba(37, 30, 48, 0.644)
+}
+.navbar li{
+    float: left;
+}
+a{
+    margin: 20px;
+    font-size: 13px;
+    color: #D7ECF6ff
+}
+pre{
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 21px;
+    text-align: center;
+    color: #D7ECF6ff
+}
+body{
+    margin: 0px;
+
+    background-image: url(myhusband.jpg);
+    background-repeat: no-repeat;
+    background-position: cover;
+    background-attachment: fixed;
+    background-size: cover;
+}
+footer{
+    text-align: center;
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13px;
+    color: #D7ECF6ff
+}
+#contact-box {
+  border: 6px double #D7ECF6;
+  border-radius: 20px;
+  background-color: #00000080;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  width: 400px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#contact-box h2 {
+  margin-top: 0;
+  color: #D7ECF6;
+  font-family: "Beau Rivage", cursive;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.contacts {
+  list-style: none;
+  font-family: "Quintessential", serif;
+  padding: 0;
+  margin: 0;
+}
+
+.contacts li {
+  margin-bottom: 10px;
+  font-family: "Quintessential", serif;
+  color: #D7ECF6;
+  line-height: 1.6;
+}
+
+.contacts a {
+  color: #b48cff;
+  font-family: "Quintessential", serif;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contacts a:hover {
+  color: #D7ECF6;
+  text-decoration: underline;
+}

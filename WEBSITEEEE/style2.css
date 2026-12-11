@@ -1,0 +1,284 @@
+*{
+    cursor: url("flincursor.png"), auto;
+    box-sizing: border-box;
+}
+#box1{
+    justify-content: center;
+    align-items: center;
+    width: 850px;
+    margin-top: 5px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+    border: 6px double #D7ECF6ff;
+    border-radius: 20px;
+    background-image: url(meow2.jpeg);
+}
+#box2{
+    border: 6px double #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #0D0B3Fff;
+    margin-top:25px;
+    margin-left: 260px;
+    height: 300px;
+    width: 150px;
+    float: left;
+}
+#box3{
+    border: 3px dotted #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #00000080;
+    margin-top:25px;
+    margin-left: 10px;
+    height: 300px;
+    width: 300px;
+    float: left;
+}
+#box4{
+    background-image: url(lover.jpg);
+    background-size: 22rem;
+    border: 2px solid #D7ECF6ff;
+    padding: 5px 20px 15px 5px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    margin-top:25px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    height: 320px;
+    width: 350px;
+    float: left;
+}
+#box5{
+    justify-content: center;
+    align-items: center;
+    border: 6px double #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #00000080;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 60px;
+    width: 300px;
+}
+header{
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: #D7ECF6ff
+}
+h1{
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    text-shadow: offset-x offset-y blur-radius color;
+    color: #D7ECF6ff
+}
+h4{
+    text-align: center;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13px;
+    color: #D7ECF6ff
+}
+.navbar ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    height: 50px;
+
+    width: 60%;
+    height: 50px;
+    padding: 0px;
+    margin: auto;
+    overflow: hidden;
+    border: 2px solid #D7ECF6ff;
+    border-radius: 8px;
+    background-color: #00000080;
+    border-radius: 20px;
+}
+.navbar a{
+    color: #D7ECF6ff;
+    display:flex;
+    text-align: center;
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 15px;
+    text-decoration: none;
+}
+.navbar a:hover{
+    background-color: rgba(37, 30, 48, 0.644)
+}
+.navbar li{
+    float: left;
+}
+a{
+    margin: 20px;
+    font-size: 13px;
+    color: #D7ECF6ff
+}
+p{
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    text-align: left;
+    line-height: 5px;
+    color: #D7ECF6ff
+}
+body{
+    margin: 0px;
+
+    background-image: url(myhusband.jpg);
+    background-repeat: no-repeat;
+    background-position: cover;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.title{
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    text-align: left;
+    color: #D7ECF6ff;
+}
+section{
+    margin-left: 2px;
+    text-align: center;
+    font-family: "Tangerine", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13px;
+    color: #D7ECF6ff
+}
+#box6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border: 3px double #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #00000080;
+    margin-top: 20px;
+    margin-left: 290px;
+    margin-right: auto;
+    height: 60px;
+    width: 750px;
+}
+.fav{
+    padding: auto;
+    font-family: "Beau Rivage", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: #D7ECF6ff;
+}
+#box7{
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border: 3px dotted #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #00000080;
+    margin-top: 10px;
+    margin-left: 260px;
+    margin-right: auto;
+    margin-bottom: 10px;
+    height: 270px;
+    width: 300px;
+    float:left;
+}
+#box8{
+    border: 6px double #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #0D0B3Fff;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    height: 270px;
+    width: 150px;
+    float: left;
+}
+.answer{
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    text-align: left;
+    color: #D7ECF6ff;
+}
+#box9{
+    justify-content: center;
+    align-items: center;
+    border: 3px dotted #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #00000080;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: auto;
+    margin-bottom: 10px;
+    height: 270px;
+    width: 350px;
+    float:left;
+}
+pre{
+    text-align: left;
+    font-family: "Quintessential", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+    color: #D7ECF6ff;
+}
+.message{
+    font-family: "Playfair Display SC", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    text-align: left;
+    color: #D7ECF6ff;
+}
+.content{
+    text-align: left;
+    font-family: "Quintessential", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+    color: #D7ECF6ff;
+}
+#box10{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 6px double #D7ECF6ff;
+    padding: 5px 20px 15px 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background-color: #00000080;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 60px;
+    width: 300px;
+}
